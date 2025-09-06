@@ -1,0 +1,2817 @@
+body{
+    background-color: rgb(230, 230, 230);
+}
+
+.u img {
+    position: relative;
+    top: 2%;
+    left: 10%;
+    animation-name: spin;
+    
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    
+}
+
+@keyframes spin {
+    0%{
+        scale:calc(1.2);
+    }
+}
+.u{
+    background-color: rgb(222, 223, 225);
+    height: 60px;
+    width: 100%;
+    top: 3%;
+    margin-bottom: 20%;
+    display: flex;
+    
+}
+
+.u ul{
+    /* position: fixed; */
+    list-style: none;
+    display: flex;
+    margin-left: 15%;   
+}
+.u ul li{
+    margin: 5px 30px;
+    text-decoration: none;
+    display: inline;
+    display: flex;
+    
+}
+
+.u ul li a{
+    text-decoration: none;
+    color: black;
+}
+.u ul li a:hover{
+    text-decoration:underline;
+    
+    
+}
+
+#s{
+    margin-top: 0.5%;
+    margin-left: 1%;
+}
+#store{
+    margin-top: 0.5%;
+    margin-left: 3%;
+}
+
+.box{
+    text-align: center;
+    position: absolute;
+    /* margin-bottom: -40%; */
+    left: 10%;
+    top: 20%;
+    color: rgb(111, 110, 110);
+    font-size: 27px;
+    text-align: left;
+
+}
+span{
+    color:black;
+    font-size:60px;
+}
+.shop{
+    position: absolute;
+    top: 30%;
+    left: 80%;
+    font-size: 18px;
+}
+
+ .shop img {
+    position: absolute;
+    top: 20%;
+    left: -30%;
+    border-radius: 100%;
+
+}
+
+.shop1{
+    position: absolute;
+    top: 38%;
+    left: 80%;
+    font-size: 18px;
+    text-decoration: none;
+    list-style: none;
+}
+
+.shop1 img{
+
+    position: absolute;
+    top: 20%;
+    left: -32%;
+    border-radius: 100%;
+    text-decoration: none;
+    list-style: none;
+}
+
+#mac{
+    position: absolute;
+    top: 60%;
+    left: 10%;
+}
+
+#mac p a{
+    font-size: 20px;
+    text-align: center;
+    margin-left: 30%;
+    margin-top: 10%;
+    text-decoration: none;
+    color: black;
+    
+}
+
+#mac p:hover{
+    text-decoration: underline;
+}
+
+#iphone{
+    position: absolute;
+    top: 60%;
+    left: 20%;
+}
+#iphone p a{
+    font-size: 20px;
+    text-align: center;
+    margin-left: 25%;
+    margin-top: 10%;
+    text-decoration: none;
+    color: black;
+}
+#iphone p:hover{
+    text-decoration: underline;
+}
+
+#ipad{
+    position: absolute;
+    top: 60%;
+    left: 30%;
+}
+
+#ipad p a{
+    font-size: 20px;
+    text-align: center;
+    margin-left: 30%;
+    margin-top: 10%;
+    text-decoration: none;
+    color: black;
+}
+
+#ipad p:hover{
+    text-decoration: underline;
+}
+
+#watch{
+    position: absolute;
+    top: 60%;
+    left: 40%;
+}
+#watch p a{
+    font-size: 20px;
+    text-align: center;
+    /* margin-left: 10%; */
+    margin-top: 30%;
+
+    text-decoration: none;
+    color: black;
+}
+
+#watch p:hover{
+    text-decoration: underline;
+}
+
+#Airpods{
+    position: absolute;
+    top: 60%;
+    left: 50%;
+}
+#Airpods p a{
+    font-size: 20px;
+    text-align: center;
+    margin-left: 20%;
+    margin-top: 10%;
+    text-decoration: none;
+    color: black;
+}
+
+#Airpods p:hover{
+    text-decoration: underline;
+}
+
+#AppleTV{
+    position: absolute;
+    top: 60%;
+    left: 60%;
+}
+#AppleTV p a{
+    font-size: 20px;
+    text-align: center;
+    /* margin-left: 10%; */
+    margin-top: 10%;
+    text-decoration: none;
+    color: black;
+}
+
+#AppleTV p:hover{
+    text-decoration: underline;
+}
+
+#HomePod{
+    position: absolute;
+    top: 60%;
+    left: 70%;
+}
+#HomePod p a{
+    font-size: 20px;
+    text-align: center;
+    /* margin-left: 10%; */
+    margin-top: 10%;
+    text-decoration: none;
+    color: black;
+}
+
+#HomePod p:hover{
+    text-decoration: underline;
+}
+
+#Accessories{
+    position: absolute;
+    top: 60%;
+    left: 80%;
+}
+#Accessories p a{
+    font-size: 20px;
+    text-align: center;
+    margin-left: 5%;
+    margin-top: 10%;
+    text-decoration: none;
+    color: black;
+}
+
+#Accessories p:hover{
+    text-decoration: underline;
+}
+
+.latest{
+    text-align: center;
+    position: absolute;
+    /* margin-bottom: -40%; */
+    left: 10%;
+    top: 80%;
+    color: rgb(111, 110, 110);
+    font-size: 15px;
+    text-align: left;
+
+}
+
+.latest span{
+    font-size: 30px;
+}
+
+.pro{
+    position: absolute;
+    top: 95%;
+    left: 10%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+.pro img{
+    border-radius: 5%;
+    
+}
+
+.pro:hover{
+    transform: scale(1.1);
+}
+
+.pro h4{
+    
+    /* text-align: center; */
+    position: absolute;
+    top: 2% ;
+    left: 3%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+    color: aliceblue;
+    /* z-index: -1; */
+}
+
+
+.mac1 {
+
+    position: absolute;
+    top: 95%;
+    left: 66%;
+    cursor: pointer;
+    border-radius: 20px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+
+.mac1 img{
+        border-radius: 5%;
+}
+
+.mac1:hover{
+    transform: scale(1.1);
+}
+
+.mac1 p{
+    position: absolute;
+    font-family:'Times New Roman', Times, serif;
+    top: 5%;
+    left: 2%;
+    font-size: 29px;
+    color: white;
+}
+
+.mac1 h2{
+    
+    text-align: center;
+    position: absolute;
+    top: 2% ;
+    left: 3%;
+    text-decoration: none;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 13px;
+    color:rgb(182, 111, 111);
+    font-weight: normal;
+
+}
+
+.mac2 {
+    position: absolute;
+    top: 95%;
+    left: 38%;
+    cursor: pointer;
+    border-radius: 20px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+
+.mac2 img{
+        border-radius: 20px;
+}
+
+.mac2:hover{
+    transform: scale(1.1);
+}
+
+
+.mac2 h5{
+    
+    
+    position: absolute;
+    top: 2% ;
+    left: 3%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+
+
+.mac3{
+    position: absolute;
+    top: 95%;
+    left: 94%;
+    border: 40px;
+    cursor: pointer;
+    border-radius: 20px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;     
+}
+
+.mac3 img{
+    border-radius: 5%;
+}
+
+.mac3:hover{
+    transform: scale(1.1);
+}
+
+.mac3 h6{
+    
+    position: absolute;
+    top: -4% ;
+    left: 4%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+
+
+
+.mac4{
+    position: absolute;
+    top: 95%;
+    left: 122%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+
+.mac4 img{
+    border-radius: 5%;
+}
+
+.mac4:hover{
+    transform: scale(1.1);
+}
+
+.mac4 h7{ 
+    
+    position: absolute;
+    top: 4% ;
+    left: 4%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+.mac5{
+    position: absolute;
+    top: 94%;
+    left: 150%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+
+.mac5 img{
+    border-radius: 5%;
+}
+
+.mac5:hover{
+    transform: scale(1.1);
+}
+.mac5 h8{ 
+    
+    position: absolute;
+    top: 10% ;
+    left: 4%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+
+
+.mac6{
+    position: absolute;
+    top: 95%;
+    left: 178%;
+    
+    cursor: pointer;
+    border-radius: 20px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+
+.mac6 img{
+    border-radius: 5%;
+}
+
+.mac6:hover{
+    transform: scale(1.1);
+}
+
+.mac6 h9{ 
+    
+    position: absolute;
+    top: 4% ;
+    left: 4%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+
+
+.mac7{
+    position: absolute;
+    top: 95%;
+    left: 206%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+
+.mac7 img{
+    border-radius:5%;
+}
+
+.mac7:hover{
+    transform: scale(1.1);
+}
+
+.mac7 h10{ 
+    
+    position: absolute;
+    top: 10% ;
+    left: 4%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+
+
+.mac8{
+    position: absolute;
+    top: 95%;
+    left: 234%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+
+.mac8 img{
+    border-radius: 4%;
+}
+
+.mac8:hover{
+    transform: scale(1.1);
+}
+
+.mac8 h11{ 
+    
+    position: absolute;
+    top: 10% ;
+    left: 4%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+
+
+.mac9{
+    position: absolute;
+    top: 95%;
+    left: 262%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+
+.mac9 img{
+    border-radius: 4%;
+}
+
+.mac9:hover{
+    transform: scale(1.1);
+}
+
+.mac9 h12{ 
+    
+    position: absolute;
+    color: aliceblue;
+    top: 10% ;
+    left: 4%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+
+
+.mac10{
+    position: absolute;
+    top: 95%;
+    left: 290%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+
+.mac10 img{
+    border-radius: 4%;
+}
+
+.mac10:hover{
+    transform: scale(1.1);
+}
+
+.mac10 h13{ 
+    
+    position: absolute;
+    color: white;
+    top: 10% ;
+    left: 4%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+
+
+
+.mac11{
+    position: absolute;
+    top: 95%;
+    left: 318%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+
+.mac11 img{
+    border-radius: 4%;
+}
+
+.mac11:hover{
+    transform: scale(1.1);
+}
+
+.mac11 h14{ 
+    
+    position: absolute;
+    top: 10% ;
+    left: 4%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+
+
+.Help{
+    text-align: center;
+    position: absolute;
+    /* margin-bottom: -40%; */
+    left: 10%;
+    top: 165%;
+    color: rgb(111, 110, 110);
+    font-size: 15px;
+    text-align: left;
+
+}
+
+.Help span{
+    font-size: 30px;
+}
+
+
+
+.Help1{
+    position: absolute;
+    top: 180%;
+    left: 10%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+
+.Help1 img{
+    border-radius: 4%;
+}
+
+.Help1:hover{
+    transform: scale(1.1);
+}
+
+.Help1 h14{ 
+    
+    position: absolute;
+    top: 3% ;
+    left: 6%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+
+
+.Help2{
+    position: absolute;
+    top: 180%;
+    left: 41%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+
+.Help2 img{
+    border-radius: 4%;
+}
+
+.Help2:hover{
+    transform: scale(1.1);
+}
+
+.Help2 h14{ 
+    
+    position: absolute;
+    top: 3% ;
+    left: 6%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+
+
+.Help3{
+    position: absolute;
+    top: 180%;
+    left: 72%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+
+.Help3 img{
+    border-radius: 4%;
+}
+
+.Help3:hover{
+    transform: scale(1.1);
+}
+
+.Help3 h14{ 
+    
+    position: absolute;
+    top: 3% ;
+    left: 6%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+
+
+.Help4{
+    position: absolute;
+    top: 180%;
+    left: 103%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    color: white;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+
+.Help4 img{
+    border-radius: 4%;
+}
+
+.Help4:hover{
+    transform: scale(1.1);
+}
+
+.Help4 h14{ 
+    
+    position: absolute;
+    top: 3% ;
+    left: 6%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+
+.Help5{
+    position: absolute;
+    top: 180%;
+    left: 134%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    color: rgb(5, 5, 5);
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+
+.Help5 img{
+    border-radius: 4%;
+}
+
+.Help5:hover{
+    transform: scale(1.1);
+}
+
+.Help5 h14{ 
+    
+    position: absolute;
+    top: 3% ;
+    left: 6%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+
+
+
+.Help6{
+    position: absolute;
+    top: 180%;
+    left: 165%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    color: rgb(5, 5, 5);
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+
+.Help6 img{
+    border-radius: 4%;
+}
+
+.Help6:hover{
+    transform: scale(1.1);
+}
+
+.Help6 h14{ 
+    
+    position: absolute;
+    top: 3% ;
+    left: 6%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+
+
+
+.Store{
+    text-align: center;
+    position: absolute;
+    /* margin-bottom: -40%; */
+    left: 10%;
+    top: 252%;
+    color: rgb(111, 110, 110);
+    font-size: 15px;
+    text-align: left;
+
+}
+
+.Store span{
+    font-size: 30px;
+}
+
+#cost {
+    position: absolute;
+    top: 270%;
+    left: 10%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    color: rgb(5, 5, 5);
+    height: 240px;
+    width: 300px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+    background-color: white;
+
+
+}
+
+#cost h12{ 
+    
+    position: absolute;
+    top: 45% ;
+    left: 6%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+#cost img{
+    position: absolute;
+    top: 17%;
+    left: 10%;
+}
+#cost:hover{  
+    transform: scale(1.1);
+}
+
+
+
+
+#cost1 {
+    position: absolute;
+    top: 270%;
+    left: 35%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    color: rgb(5, 5, 5);
+    height: 240px;
+    width: 300px;
+    cursor: pointer;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+#cost1 h12{ 
+    
+    position: absolute;
+    top: 40% ;
+    left: 6%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+#cost1 span{
+    font-size: 25px;
+    position:relative;
+    bottom: 1px;
+    color: rgb(0, 128, 220);
+}
+#cost1 img{
+    position: absolute;
+    top: 1%;
+    left: 32%;
+    border-radius: 100%;
+}
+#cost1:hover{  
+    transform: scale(1.1);
+}
+
+
+
+
+
+#cost2 {
+    position: absolute;
+    top: 270%;
+    left: 60%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    color: rgb(5, 5, 5);
+    height: 240px;
+    width: 300px;
+    cursor: pointer;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+#cost2 h12{ 
+    
+    position: absolute;
+    top: 40% ;
+    left: 6%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+#cost2 span{
+    font-size: 25px;
+    position:relative;
+    bottom: 1px;
+    color: rgb(0, 128, 220);
+}
+#cost2 img{
+    position: absolute;
+    top: 1%;
+    left: 32%;
+    border-radius: 100%;
+}
+#cost2:hover{  
+    transform: scale(1.1);
+}
+
+
+
+
+#cost3 {
+    position: absolute;
+    top: 270%;
+    left: 60%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    color: rgb(5, 5, 5);
+    height: 240px;
+    width: 300px;
+    cursor: pointer;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+#cost3 h12{ 
+    
+    position: absolute;
+    top: 40% ;
+    left: 6%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+#cost3 span{
+    font-size: 25px;
+    position:relative;
+    bottom: 1px;
+    
+    background: linear-gradient(to right,rgb(201, 123, 7),red,blue,green);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+#cost3 img{
+    position: absolute;
+    top: 1%;
+    left: 20;
+    border-radius: 100%;
+}
+#cost3:hover{  
+    transform: scale(1.1);
+}
+
+
+
+
+
+#cost4 {
+    position: absolute;
+    top: 270%;
+    left: 60%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    color: rgb(5, 5, 5);
+    height: 240px;
+    width: 300px;
+    cursor: pointer;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+#cost4 h12{ 
+    
+    position: absolute;
+    top: 40% ;
+    left: 6%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+}
+
+#cost4 span{
+    left: 6%;
+    font-size: 25px;
+    position:relative;
+    bottom: -52%;
+    
+    color: blueviolet;
+}
+#cost4 img{
+    position: absolute;
+    top: 1%;
+    left: 20;
+    border-radius: 100%;
+}
+#cost4:hover{  
+    transform: scale(1.1);
+}
+
+
+
+
+
+#cost5 {
+    position: absolute;
+    top: 270%;
+    left: 85%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    color: rgb(5, 5, 5);
+    height: 240px;
+    width: 300px;
+    cursor: pointer;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+#cost5 h12{ 
+    
+    position: absolute;
+    top: 40% ;
+    left: 6%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+    color: rgb(81, 134, 1);
+}
+
+#cost5 span{   
+    font-size: 25px;  
+}
+#cost5 img{
+    position: absolute;
+    top: 1%;
+    left: 20;
+    border-radius: 100%;
+}
+#cost5:hover{  
+    transform: scale(1.1);
+}
+
+
+
+
+
+#cost6 {
+    position: absolute;
+    top: 270%;
+    left: 110%;
+    /* border: 40px; */
+    cursor: pointer;
+    border-radius: 20px;
+    color: rgb(5, 5, 5);
+    height: 240px;
+    width: 300px;
+    cursor: pointer;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 0 5px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+#cost6 h12{ 
+    
+    position: absolute;
+    top: 40% ;
+    left: 6%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;   
+    font-weight: normal;
+    color: rgb(1, 59, 134);
+}
+
+#cost6 span{   
+    font-size: 25px;  
+}
+#cost6 img{
+    position: absolute;
+    top: 1%;
+    left: 20;
+    border-radius: 100%;
+}
+#cost6:hover{  
+    transform: scale(1.1);
+}
+
+
+
+
+
+.Store1{
+    text-align: center;
+    position: absolute;
+    /* margin-bottom: -40%; */
+    left: 10%;
+    top: 311%;
+    color: rgb(111, 110, 110);
+    font-size: 15px;
+    text-align: left;
+
+}
+
+.Store1 span{
+    font-size: 30px;
+}
+
+
+
+
+
+.Accessories1{
+    position: absolute;
+    top: 335%;
+    left: 10%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+.Accessories1 img{
+    border-radius: 5%;
+    
+}
+
+.Accessories1:hover{
+    transform: scale(1.1);
+}
+
+.Accessories1 h12{
+
+    position: absolute;
+    top: 10%;left: 10%;
+    font-size:40px ;
+}
+
+.Accessories1 span{
+        position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 22px;   
+    font-weight: normal;
+}
+
+
+
+
+
+.Accessories2{
+    position: absolute;
+    top: 335%;
+    left: 40%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    width: 300px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+    background-color: white;
+}
+.Accessories2 img{
+    border-radius: 5%;
+    position: absolute;
+    top: 25px;
+    left: 45px;
+    
+}
+
+.Accessories2:hover{
+    transform: scale(1.1);
+}
+
+.Accessories2 h12{
+
+    position: absolute;
+    top: 65%;left: 10%;
+    font-size:20px ;
+}
+
+.Accessories2 span{
+    position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 20px;   
+    font-weight: normal;
+}
+
+
+
+
+
+.Accessories3{
+    position: absolute;
+    top: 335%;
+    left: 64%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    width: 300px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+    background-color: white;
+}
+.Accessories3 img{
+    border-radius: 5%;
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    
+}
+
+.Accessories3:hover{
+    transform: scale(1.1);
+}
+
+.Accessories3 h12{
+
+    position: absolute;
+    top: 65%;left: 10%;
+    font-size:20px ;
+}
+
+.Accessories3 span{
+    position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 30px;   
+    font-weight: normal;
+}
+
+
+
+
+
+.Accessories4{
+    position: absolute;
+    top: 335%;
+    left: 88%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    width: 300px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+    background-color: white;
+}
+.Accessories4 img{
+    border-radius: 5%;
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    
+}
+
+.Accessories4:hover{
+    transform: scale(1.1);
+}
+
+.Accessories4 h12{
+
+    position: absolute;
+    top: 65%;left: 10%;
+    font-size:20px ;
+}
+
+.Accessories4 span{
+    position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 30px;   
+    font-weight: normal;
+}
+
+
+
+
+
+.Accessories5{
+    position: absolute;
+    top: 335%;
+    left: 112%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    width: 300px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+    background-color: white;
+}
+.Accessories5 img{
+    border-radius: 5%;
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    
+}
+
+.Accessories5:hover{
+    transform: scale(1.1);
+}
+
+.Accessories5 h12{
+
+    position: absolute;
+    top: 65%;left: 10%;
+    font-size:20px ;
+}
+
+.Accessories5 span{
+    position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 30px;   
+    font-weight: normal;
+}
+
+
+
+
+
+.Accessories6{
+    position: absolute;
+    top: 335%;
+    left: 137%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    width: 300px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+    background-color: white;
+}
+.Accessories6 img{
+    border-radius: 5%;
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    
+}
+
+.Accessories6:hover{
+    transform: scale(1.1);
+}
+
+.Accessories6 h12{
+
+    position: absolute;
+    top: 65%;left: 10%;
+    font-size:20px ;
+}
+
+.Accessories6 span{
+    position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 30px;   
+    font-weight: normal;
+}
+
+
+
+
+.Accessories7{
+    position: absolute;
+    top: 335%;
+    left: 162%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    width: 300px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+    background-color: white;
+}.Accessories7 img{
+    border-radius: 5%;
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    
+}
+.Accessories7:hover{
+    transform: scale(1.1);
+}
+.Accessories7 h12{
+
+    position: absolute;
+    top: 65%;left: 10%;
+    font-size:20px ;
+}
+.Accessories7 span{
+    position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 30px;   
+    font-weight: normal;
+}
+
+
+
+
+
+.Accessories8{
+    position: absolute;
+    top: 335%;
+    left: 187%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    width: 300px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+    background-color: white;
+}
+.Accessories8 img{
+    border-radius: 5%;
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    
+}
+
+.Accessories8:hover{
+    transform: scale(1.1);
+}
+
+.Accessories8 h12{
+
+    position: absolute;
+    top: 65%;left: 10%;
+    font-size:20px ;
+}
+
+.Accessories8 span{
+    position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 30px;   
+    font-weight: normal;
+}
+
+
+
+
+
+.Accessories9{
+    position: absolute;
+    top: 335%;
+    left: 212%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    width: 300px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+    background-color: white;
+}
+.Accessories9 img{
+    border-radius: 5%;
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    
+}
+
+.Accessories9:hover{
+    transform: scale(1.1);
+}
+
+.Accessories9 h12{
+
+    position: absolute;
+    top: 65%;left: 10%;
+    font-size:20px ;
+}
+
+.Accessories9 span{
+    position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 30px;   
+    font-weight: normal;
+}
+
+
+
+
+
+.Accessories10{
+    position: absolute;
+    top: 335%;
+    left: 240%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+.Accessories10 img{
+    border-radius: 5%;
+    
+}
+
+.Accessories10:hover{
+    transform: scale(1.1);
+}
+
+.Accessories10 h12{
+
+    position: absolute;
+    top: 7%;left: 8%;
+    font-size:35px ;
+}
+
+
+
+
+
+
+.loud{
+    text-align: center;
+    position: absolute;
+    /* margin-bottom: -40%; */
+    left: 10%;
+    top: 408%;
+    color: rgb(111, 110, 110);
+    font-size: 15px;
+    text-align: left;
+
+}
+
+.loud span{
+    font-size: 30px;
+}
+
+
+
+
+
+
+.loud1{
+    position: absolute;
+    top: 425%;
+    left: 10%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+.loud1 img{
+    border-radius: 5%;
+    
+}
+
+.loud1:hover{
+    transform: scale(1.1);
+}
+
+.loud1 h12{
+
+    position: absolute;
+    top: 10%;left: 10%;
+    font-size:38px ;
+}
+
+.loud1 span{
+        position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 22px;   
+    font-weight: normal;
+}
+
+
+
+
+
+
+.loud2{
+    position: absolute;
+    top: 425%;
+    left: 40%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    width: 300px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+    background-color: white;
+}
+.loud2 img{
+    border-radius: 5%;
+    position: absolute;
+    top: 25px;
+    left: 45px;
+    
+}
+
+.loud2:hover{
+    transform: scale(1.1);
+}
+
+.loud2 h12{
+
+    position: absolute;
+    top: 65%;left: 10%;
+    font-size:20px ;
+}
+
+.loud2 span{
+    position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 20px;   
+    font-weight: normal;
+}
+.loud2 p{
+    position: absolute;
+    top: -100% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 15px;   
+    font-weight: normal;
+    color:brown
+}
+
+
+
+
+
+.loud3{
+    position: absolute;
+    top: 425%;
+    left: 64%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    width: 300px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+    background-color: white;
+}
+.loud3 img{
+    border-radius: 5%;
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    
+}
+
+.loud3:hover{
+    transform: scale(1.1);
+}
+
+.loud3 h12{
+
+    position: absolute;
+    top: 65%;left: 10%;
+    font-size:20px ;
+}
+
+.loud3 span{
+    position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 30px;   
+    font-weight: normal;
+}
+.loud3 p{
+    position: absolute;
+    top: -200% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 15px;   
+    font-weight: normal;
+    color:brown
+}
+
+
+
+
+.loud4{
+    position: absolute;
+    top: 425%;
+    left: 88%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    width: 300px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+    background-color: white;
+}
+.loud4 img{
+    border-radius: 5%;
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    
+}
+
+.loud4:hover{
+    transform: scale(1.1);
+}
+
+.loud4 h12{
+
+    position: absolute;
+    top: 65%;left: 10%;
+    font-size:20px ;
+}
+
+.loud4 span{
+    position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 30px;   
+    font-weight: normal;
+}
+.loud4 p{
+    position: absolute;
+    top: -100% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 15px;   
+    font-weight: normal;
+    color:brown
+}
+
+
+
+
+.loud5{
+    position: absolute;
+    top: 425%;
+    left: 112%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    width: 300px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+    background-color: white;
+}
+.loud5 img{
+    border-radius: 5%;
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    
+}
+
+.loud5:hover{
+    transform: scale(1.1);
+}
+
+.loud5 h12{
+
+    position: absolute;
+    top: 65%;left: 10%;
+    font-size:20px ;
+}
+
+.loud5 span{
+    position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 30px;   
+    font-weight: normal;
+}
+.loud5 p{
+    position: absolute;
+    top: -200% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 15px;   
+    font-weight: normal;
+    color:brown
+}
+
+
+
+
+.loud6{
+    position: absolute;
+    top: 425%;
+    left: 137%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    width: 300px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+    background-color: white;
+}
+.loud6 img{
+    border-radius: 5%;
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    
+}
+
+.loud6:hover{
+    transform: scale(1.1);
+}
+
+.loud6 h12{
+
+    position: absolute;
+    top: 65%;left: 10%;
+    font-size:20px ;
+}
+
+.loud6 span{
+    position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 30px;   
+    font-weight: normal;
+}
+
+
+
+
+.loud7{
+    position: absolute;
+    top: 425%;
+    left: 162%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    width: 300px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+    background-color: white;
+}
+.loud7 img{
+    border-radius: 5%;
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    
+}
+.loud7:hover{
+    transform: scale(1.1);
+}
+.loud7 h12{
+
+    position: absolute;
+    top: 65%;left: 10%;
+    font-size:20px ;
+}
+.loud7 span{
+    position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 30px;   
+    font-weight: normal;
+}
+
+
+
+
+
+.loud8{
+    position: absolute;
+    top: 425%;
+    left: 187%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    width: 300px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+    background-color: white;
+}
+.loud8 img{
+    border-radius: 5%;
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    
+}
+
+.loud8:hover{
+    transform: scale(1.1);
+}
+
+.loud8 h12{
+
+    position: absolute;
+    top: 65%;left: 10%;
+    font-size:20px ;
+}
+
+.loud8 span{
+    position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 30px;   
+    font-weight: normal;
+}
+
+
+
+
+
+.loud9{
+    position: absolute;
+    top: 425%;
+    left: 212%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    width: 300px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+    background-color: white;
+}
+.loud9 img{
+    border-radius: 5%;
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    
+}
+
+.loud9:hover{
+    transform: scale(1.1);
+}
+
+.loud9 h12{
+
+    position: absolute;
+    top: 65%;left: 10%;
+    font-size:20px ;
+}
+
+.loud9 span{
+    position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 30px;   
+    font-weight: normal;
+}
+
+
+
+
+
+
+.experience{
+    text-align: center;
+    position: absolute;
+    /* margin-bottom: -40%; */
+    left: 10%;
+    top: 495%;
+    color: rgb(111, 110, 110);
+    font-size: 15px;
+    text-align: left;
+
+}
+
+.experience span{
+    font-size: 30px;
+}
+
+
+
+
+
+
+.experience1{
+    position: absolute;
+    top: 510%;
+    left: 10%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+.experience1 img{
+    border-radius: 5%;
+    
+}
+
+.experience1:hover{
+    transform: scale(1.1);
+}
+
+.experience1 h12{
+
+    position: absolute;
+    top: 10%;left: 10%;
+    font-size:38px ;
+}
+
+.experience1 span{
+        position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 22px;   
+    font-weight: normal;
+}
+
+
+
+
+
+
+.experience2{
+    position: absolute;
+    top: 510%;
+    left: 43%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+.experience2 img{
+    border-radius: 5%;
+    
+}
+
+.experience2:hover{
+    transform: scale(1.1);
+}
+
+.experience2 h12{
+
+    position: absolute;
+    top: 10%;left: 10%;
+    font-size:38px ;
+}
+
+.experience2 span{
+        position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 22px;   
+    font-weight: normal;
+}
+
+
+
+
+
+
+.experience3{
+    position: absolute;
+    top: 510%;
+    left: 76%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+.experience3 img{
+    border-radius: 5%;
+    
+}
+
+.experience3:hover{
+    transform: scale(1.1);
+}
+
+.experience3 h12{
+
+    position: absolute;
+    top: 10%;left: 10%;
+    font-size:38px ;
+}
+
+.experience3 span{
+        position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 22px;   
+    font-weight: normal;
+}
+
+
+
+
+
+
+.experience4{
+    position: absolute;
+    top: 510%;
+    left: 109%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+.experience4 img{
+    border-radius: 5%;
+    
+}
+
+.experience4:hover{
+    transform: scale(1.1);
+}
+
+.experience4 h12{
+
+    position: absolute;
+    top: 10%;left: 10%;
+    font-size:38px ;
+}
+
+.experience4 span{
+        position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 22px;   
+    font-weight: normal;
+}
+
+
+
+
+
+
+.experience5{
+    position: absolute;
+    top: 510%;
+    left: 142%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+.experience5 img{
+    border-radius: 5%;
+    
+}
+
+.experience5:hover{
+    transform: scale(1.1);
+}
+
+.experience5 h12{
+
+    position: absolute;
+    top: 10%;left: 10%;
+    font-size:38px ;
+}
+
+
+.experience5 span{
+        position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 22px;   
+    font-weight: normal;
+}
+
+
+
+
+
+
+
+.saving{
+    text-align: center;
+    position: absolute;
+    /* margin-bottom: -40%; */
+    left: 10%;
+    top: 587%;
+    color: rgb(111, 110, 110);
+    font-size: 15px;
+    text-align: left;
+
+}
+
+.saving span{
+    font-size: 30px;
+}
+
+
+
+
+
+.saving1{
+    position: absolute;
+    top: 600%;
+    left: 10%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+.saving1 img{
+    border-radius: 5%;
+    
+}
+
+.saving1:hover{
+    transform: scale(1.1);
+}
+
+.saving1 h12{
+
+    position: absolute;
+    top: 12%;left: 10%;
+    font-size:10px ;
+}
+
+.saving1 span{
+        position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 22px;   
+    font-weight: normal;
+}
+
+
+
+
+.saving2{
+    position: absolute;
+    top: 600%;
+    left: 38%;
+    /* border: 40px; */
+    border-radius: 22px;
+    height: 470px;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgb(30, 25, 25), 0 0 30px rgb(254, 254, 254) , 0 0 10px rgb(130, 132, 132);
+    transition: 1s;
+}
+.saving2 img{
+    border-radius: 5%;
+    
+}
+
+.saving2:hover{
+    transform: scale(1.1);
+}
+
+.saving2 h12{
+
+    position: absolute;
+    top: 10%;left: 15%;
+    font-size:30px ;
+    color: white;
+}
+
+
+.saving2 span{
+        position: absolute;
+    top: 75% ;
+    left: 1%;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 22px;   
+    font-weight: normal;
+    color: white;
+}
+
+
+
+
+.quick{
+    text-align: center;
+    position: absolute;
+    /* margin-bottom: -40%; */
+    left: 10%;
+    top: 673%;
+    color: rgb(111, 110, 110);
+    font-size: 15px;
+    text-align: left;
+
+}
+
+.quick span{
+    font-size: 30px;
+}
+
+
+
+
+.head{
+    position: absolute;
+    top: 685%;
+    left: 10%; 
+    font-size: 20px;
+    font-weight: 100;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    font-family: sans-serif;
+    
+
+}
+.head  a{
+    list-style: none;
+    display: inline;
+    padding: 2rem;
+    text-decoration: none;
+          background-color: rgb(255, 255, 255);
+      color: rgb(8, 8, 8);
+      padding: 12px 24px;
+      text-decoration: none;
+      border: none;
+      border-color: 5px black;
+      border-radius: 30px;
+      font-size: 16px;
+      transition: 1s;
+}
+
+.head a:hover{
+    background-color: black;
+    color: white;
+    text-decoration: underline;
+    transition: 2s;
+}
+
+
+
+
+.head1 p{
+    position: absolute;
+    top: 700%;
+    left: 20%;
+    font-size: 12px;
+    font-weight: 100;
+    font-family: sans-serif;
+    color: rgb(110, 109, 109);
+}
+
+
+
+.online p{
+    position: absolute;
+    top: 807%;
+    left: 23%;
+    display: inline;
+}
+.online img{
+    position: absolute;
+    top: 808%;
+    left: 20%;
+    display: inline;
+}
+
+
+.learn1 p{
+    position: absolute;
+    top: 812%;
+    left: 23%;
+    display: inline;
+    color: black;
+    font-size: 13px;
+    
+}
+
+    .learn {
+        position: absolute;
+        top: 817%;
+        left: 21%;
+        flex-direction: column;
+        gap: 2px;
+        font-style: normal;
+        display:flex;
+        
+
+    }
+
+    .learn a {
+        color: rgb(56, 56, 56);
+        text-decoration: none;
+        text-align: center;
+        padding: 5px 13px;
+        font-size: 14px;
+        font-weight: 100;
+
+    }
+.learn a:hover{
+    text-decoration: underline;
+}
+
+
+
+.learn2 p{
+    position: absolute;
+    top: 859%;
+    left: 23%;
+    display: inline;
+    color: black;
+    font-size: 13px;
+    font-weight: 300;
+}
+
+.learn2 a{
+    position: absolute;
+    top: 865%;
+    left: 23%;
+    display: inline;
+    color: rgb(81, 81, 81);
+    font-size: 13px;
+    font-weight: 100;
+    text-decoration: none;
+    padding: 5px;
+}
+.learn2 a:hover{
+    text-decoration: underline;
+}
+
+
+
+
+
+    .learn3 {
+        position: absolute;
+        top: 817%;
+        left: 35%;
+        flex-direction: column;
+        gap: 2px;
+        font-style: normal;
+        display: flex;
+        
+
+    }
+.learn3 p{
+    position: absolute;
+    top: -37px;
+    left: 30%;
+    display: inline;
+    color: black;
+    font-size: 13px;
+    font-weight: 400;
+}
+    .learn3 a {
+        color: rgb(56, 56, 56);
+        text-decoration: none;
+        text-align: center;
+        padding: 5px 13px;
+        font-size: 14px;
+        font-weight: 100;
+    }
+.learn3 a:hover{
+    text-decoration: underline;
+}
+
+
+
+
+    .learn5 {
+        position: absolute;
+        top: 835%;
+        left: 36%;
+        flex-direction: column;
+        gap: 2px;
+        font-style: normal;
+        
+
+    }
+
+
+.learn6 p{
+    position: absolute;
+    top: 830%;
+    left: 39%;
+    display: inline;
+    color: black;
+    font-size: 13px;
+    font-weight: 300;
+}
+
+.learn5 a{
+    /* position: absolute;
+    top: 857%;
+    left: 23%; */
+    display: inline;
+    color: rgb(63, 63, 63);
+    font-size: 14px;
+    font-weight: 100;
+    text-decoration: none;
+    padding: 5px 44px;
+}
+.learn5 a:hover{
+    text-decoration: underline;
+}
+
+
+
+
+    .learn7 {
+        position: absolute;
+        top: 817%;
+        left: 52%;
+        flex-direction: column;
+        gap: 2px;
+        font-style: normal;
+        
+
+    }
+
+
+.learn8 p{
+    position: absolute;
+    top: 812%;
+    left: 55%;
+    display: inline;
+    color: black;
+    font-size: 13px;
+    font-weight: 300;
+}
+
+.learn7 a{
+    /* position: absolute;
+    top: 857%;
+    left: 23%; */
+    display: inline;
+    color: rgb(89, 87, 87);
+    font-size: 14px;
+    font-weight: 100;
+    text-decoration: none;
+    padding: 5px 44px;
+    font-weight: 100;
+}
+.learn7 a:hover{
+    text-decoration: underline;
+}
+
+
+
+
+    .learn9 {
+        position: absolute;
+        top: 817%;
+        left: 52%;
+        flex-direction: column;
+        gap: 2px;
+        font-style: normal;
+        
+
+    }
+
+
+.learn10 p{
+    position: absolute;
+    top: 812%;
+    left: 55%;
+    display: inline;
+    color: black;
+    font-size: 13px;
+    font-weight: 300;
+}
+
+.learn9 a{
+    /* position: absolute;
+    top: 857%;
+    left: 23%; */
+    display: inline;
+    color: rgb(89, 87, 87);
+    font-size: 14px;
+    font-weight: 100;
+    text-decoration: none;
+    padding: 5px 44px;
+    font-weight: 100;
+}
+.learn9 a:hover{
+    text-decoration: underline;
+}
